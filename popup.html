@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Summarizer</title>
+  </head>
+  <body style="min-width: 300px; padding: 10px; font-family: sans-serif">
+    <select id="summary-type">
+      <option value="short">Short Summary</option>
+      <option value="detailed">Detailed Summary</option>
+      <option value="bullet">Bullet Points</option>
+    </select>
+    <button id="summarize-btn">Summarize</button>
+    <button id="copy-btn">Copy to Clipboard</button>
+
+    <pre id="result">Select a type and click summarize</pre>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
